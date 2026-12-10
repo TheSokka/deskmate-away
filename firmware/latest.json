@@ -1,7 +1,7 @@
 {
-  "version": "26.12",
-  "size": 2551837,
-  "sha256": "0c2ea952ac11cd9b9d70734e7ed95dce7a456bd0960aa7fbf6115b4e4097c433",
-  "url": "DeskMateOS-26.12.bin",
-  "notes": "Both cores draw the screen, apps stay open, a quick launch screen, Focus hand-off and real moon phases."
+  "version": "26.12.1",
+  "size": 2566844,
+  "sha256": "14cdfaec469e367fac4f76e8ff75e8bfe330728b6afe17223525bbdf091644af",
+  "url": "DeskMateOS-26.12.1.bin",
+  "notes": "Edit countdowns and world clocks on DeskMate, task streaks, a fresh look and new sounds"
 }
